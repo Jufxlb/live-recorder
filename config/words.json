@@ -1,0 +1,315 @@
+{
+  "version": 2,
+  "updated": "2026-12-05",
+  "note": "违禁词词库（外置，改完存盘即生效，不用重新打包）。allow / exclude 里写的是正则；negate=true 表示前面 4 个字里出现 不/非/无/没/未/别/勿 时不算。",
+  "allow": [
+    "最近",
+    "最少",
+    "最多",
+    "最初",
+    "最终",
+    "第一次",
+    "第一时间",
+    "第一步",
+    "第一天",
+    "第一口",
+    "第一杯",
+    "第一波",
+    "第一轮",
+    "第一件",
+    "第一单",
+    "最后一波",
+    "最后一天",
+    "最后两天",
+    "最好(?:是|先|别|不要|放|在|冷藏|冷冻|饭后|早上|睡前|搭配|趁)",
+    "最低(?:温度|气温)",
+    "最高(?:温度|气温)"
+  ],
+  "entries": [
+    {
+      "id": "abs_extreme",
+      "level": "red",
+      "type": "regex",
+      "pattern": "最\\s*(?:好|佳|强|高\\s*级|高\\s*端|先\\s*进|专\\s*业|权\\s*威|便\\s*宜|实\\s*惠|划\\s*算)",
+      "note": "绝对化用语（极限词）"
+    },
+    {
+      "id": "abs_first",
+      "level": "red",
+      "type": "regex",
+      "pattern": "(?:全国|全网|全球|世界|中国|行业|类目|销量|排行|排名)\\s*第\\s*一|第\\s*一\\s*(?:品牌|名)",
+      "note": "绝对化用语（第一/排名）"
+    },
+    {
+      "id": "abs_top",
+      "level": "red",
+      "type": "exact",
+      "word": "顶级",
+      "note": "绝对化用语（顶级）"
+    },
+    {
+      "id": "abs_top2",
+      "level": "red",
+      "type": "exact",
+      "word": "顶尖",
+      "note": "绝对化用语（顶尖）"
+    },
+    {
+      "id": "abs_national",
+      "level": "red",
+      "type": "exact",
+      "word": "国家级",
+      "note": "绝对化用语（国家级）"
+    },
+    {
+      "id": "abs_world",
+      "level": "red",
+      "type": "exact",
+      "word": "世界级",
+      "note": "绝对化用语（世界级）"
+    },
+    {
+      "id": "abs_only",
+      "level": "red",
+      "type": "exact",
+      "word": "唯一",
+      "note": "绝对化用语（唯一）"
+    },
+    {
+      "id": "abs_exclusive",
+      "level": "red",
+      "type": "exact",
+      "word": "独家",
+      "note": "绝对化用语（独家）"
+    },
+    {
+      "id": "abs_首创",
+      "level": "red",
+      "type": "exact",
+      "word": "首创",
+      "note": "绝对化用语（首创）"
+    },
+    {
+      "id": "abs_firstever",
+      "level": "red",
+      "type": "exact",
+      "word": "首个",
+      "note": "绝对化用语（首个）"
+    },
+    {
+      "id": "abs_unprecedented",
+      "level": "red",
+      "type": "regex",
+      "pattern": "史无前例|前所未有",
+      "note": "绝对化用语（史无前例）"
+    },
+    {
+      "id": "abs_omnipotent",
+      "level": "red",
+      "type": "exact",
+      "word": "万能",
+      "note": "绝对化用语（万能）"
+    },
+    {
+      "id": "abs_percent",
+      "level": "red",
+      "type": "regex",
+      "pattern": "100\\s*%|百分之百|百分百",
+      "note": "虚假承诺（百分百）"
+    },
+    {
+      "id": "promise",
+      "level": "red",
+      "type": "regex",
+      "pattern": "无效\\s*退款|保证\\s*有效|一次\\s*见效|立竿见影|包治|永不复发|绝对有效",
+      "note": "虚假承诺（效果/退款保证）"
+    },
+    {
+      "id": "promise_forever",
+      "level": "red",
+      "type": "exact",
+      "word": "永久",
+      "note": "虚假承诺（永久）"
+    },
+    {
+      "id": "med_cure",
+      "level": "red",
+      "type": "regex",
+      "negate": true,
+      "pattern": "治疗|根治|药到病除|疗效|药效|处方",
+      "note": "医疗功效（疾病治疗）"
+    },
+    {
+      "id": "med_chronic",
+      "level": "red",
+      "type": "regex",
+      "negate": true,
+      "pattern": "降血糖|降血压|降血脂|降尿酸|抗癌|防癌|抗肿瘤|消炎|杀菌",
+      "note": "医疗功效（疾病/症状）"
+    },
+    {
+      "id": "med_beauty",
+      "level": "red",
+      "type": "regex",
+      "negate": true,
+      "pattern": "祛斑|祛痘|生发|防脱|丰胸|壮阳",
+      "note": "医疗功效（美容/生理）"
+    },
+    {
+      "id": "med_immune",
+      "level": "red",
+      "type": "regex",
+      "negate": true,
+      "pattern": "排毒|提高免疫力|增强免疫力|修复受损|改善睡眠|调理肠胃|缓解便秘",
+      "note": "医疗功效（保健功能宣称）"
+    },
+    {
+      "id": "med_weight",
+      "level": "red",
+      "type": "regex",
+      "negate": true,
+      "pattern": "减肥|瘦身|燃脂|减脂",
+      "exclude": ["减脂(?:期|人群|期间|的人)"],
+      "note": "普通食品不得宣称减肥功效"
+    },
+    {
+      "id": "price_lowest",
+      "level": "yellow",
+      "type": "regex",
+      "pattern": "全网\\s*最低|史上\\s*最低|历史\\s*最低|最低\\s*价",
+      "note": "价格违规（最低价比较）"
+    },
+    {
+      "id": "price_loss",
+      "level": "yellow",
+      "type": "regex",
+      "pattern": "亏本|赔本|赔钱\\s*卖|亏钱\\s*卖",
+      "note": "价格违规（亏本噱头）"
+    },
+    {
+      "id": "stock_lastN",
+      "level": "yellow",
+      "type": "regex",
+      "pattern": "最后\\s*\\d+\\s*[单件个份箱桶]",
+      "note": "诱导性库存（最后 N 单）"
+    },
+    {
+      "id": "stock_onlyN",
+      "level": "yellow",
+      "type": "regex",
+      "pattern": "仅剩\\s*\\d+|只剩\\s*\\d+\\s*[单件个份]|就剩\\s*\\d+\\s*[单件个份]|还剩\\s*\\d+\\s*[单件个份]",
+      "note": "诱导性库存（仅剩 N 件）"
+    },
+    {
+      "id": "stock_kick",
+      "level": "yellow",
+      "type": "regex",
+      "pattern": "(?:连|链)\\s*[踢Tt提]\\s*[带代]\\s*补|[踢Tt提]\\s*单",
+      "note": "诱导性库存（踢单补单，制造虚假名额，需人工确认）"
+    },
+    {
+      "id": "gray_pinyin_best",
+      "level": "gray",
+      "type": "pinyin",
+      "word": "最好",
+      "note": "谐音疑似绝对化（最好）"
+    },
+    {
+      "id": "gray_homophone_zhui",
+      "level": "gray",
+      "type": "exact",
+      "word": "坠好",
+      "note": "谐音规避“最好”（疑似绝对化）"
+    },
+    {
+      "id": "gray_pinyin_best2",
+      "level": "gray",
+      "type": "pinyin",
+      "word": "最佳",
+      "note": "谐音疑似绝对化（最佳）"
+    },
+    {
+      "id": "gray_pinyin_strong",
+      "level": "gray",
+      "type": "pinyin",
+      "word": "最强",
+      "note": "谐音疑似绝对化（最强）"
+    },
+    {
+      "id": "gray_pinyin_low",
+      "level": "gray",
+      "type": "pinyin",
+      "word": "最低",
+      "note": "谐音疑似绝对化（最低）"
+    },
+    {
+      "id": "gray_data_pct",
+      "level": "gray",
+      "type": "regex",
+      "pattern": "高达\\s*\\d+(?:\\.\\d+)?\\s*%",
+      "note": "数据类绝对化表述（需出处）"
+    },
+    {
+      "id": "gray_data_ratio",
+      "level": "gray",
+      "type": "regex",
+      "pattern": "国标\\s*的?\\s*\\d+(?:\\.\\d+)?\\s*倍",
+      "note": "对比国标倍数（需检测报告）"
+    },
+    {
+      "id": "gray_data_yi",
+      "level": "gray",
+      "type": "regex",
+      "pattern": "\\d+\\s*亿\\s*(?:专利)?\\s*益生[菌均军]",
+      "note": "菌株数量宣称（需检测报告）",
+      "cooldown": 300
+    },
+    {
+      "id": "gray_org_cert",
+      "level": "gray",
+      "type": "regex",
+      "pattern": "三重有机认证|有机认证",
+      "note": "认证宣称（需证书）",
+      "cooldown": 300
+    },
+    {
+      "id": "gray_scarcity",
+      "level": "gray",
+      "type": "regex",
+      "pattern": "名额有限|库存告急|最后名额|仅剩名额|人手一单",
+      "note": "模糊诱导库存（未给具体数字）",
+      "cooldown": 180
+    },
+    {
+      "id": "gray_absolute",
+      "level": "gray",
+      "type": "exact",
+      "word": "绝对",
+      "exclude": [
+        "绝对不(?:含|是|会|用|添加|存在|可能)|绝对没(?:有|问题)"
+      ],
+      "note": "绝对化表述（疑似）"
+    },
+    {
+      "id": "gray_guarantee",
+      "level": "gray",
+      "type": "exact",
+      "word": "保证",
+      "exclude": [
+        "保证(?:正品|质量|新鲜|发货|售后|安全)"
+      ],
+      "note": "承诺类表述（疑似）"
+    }
+  ],
+  "consistency": [
+    {
+      "id": "lactose_ratio",
+      "name": "乳糖不耐比例",
+      "level": "gray",
+      "topic": ["乳糖不耐"],
+      "window": 20,
+      "pattern": "(\\d{1,3})\\s*%\\s*[-~—到至]\\s*(\\d{1,3})\\s*%|(\\d{1,3})\\s*%",
+      "note": "同一指标前后数字不一致（口径冲突，易被判数据无依据）"
+    }
+  ]
+}

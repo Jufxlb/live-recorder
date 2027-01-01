@@ -1,0 +1,5 @@
+playwright>=1.40
+faster-whisper>=1.0
+av>=12,<14
+PyYAML>=6.0
+pypinyin>=0.55

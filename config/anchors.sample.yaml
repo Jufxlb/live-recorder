@@ -1,0 +1,56 @@
+# 配置模板：复制为 config/anchors.yaml 后使用
+#   cp config/anchors.sample.yaml config/anchors.yaml
+# 真实配置（含直播间号）不要提交到 Git，config/anchors.yaml 已在 .gitignore 中忽略。
+
+defaults:
+  poll_seconds: 60
+  offline_confirm: 3
+  chunk_minutes: 30
+  quality_order:
+  - SD1
+  - SD2
+  - HD1
+  - FULL_HD1
+  output_dir: output
+  record_mode: video
+  transcribe_model: small
+  guard_model: small
+  transcribe_device: auto
+  transcribe_compute: int8
+  language: zh
+  transcribe_prompt: false
+  asr_hotwords: true
+  asr_fast: true
+  proofread_enabled: true
+  ark_api_key: ''
+  ark_base_url: ''
+  ark_model: doubao-seed-2-1-lite-260915
+  proofread_min_conf: 0.75
+  keep_days: 14
+  keep_ts: false
+  resume_window: 30
+  rename_rule: ''
+  max_tasks: 3
+  max_split: 0
+  disk_min_gb: 2.0
+  sound_enabled: true
+  watch_window: ''
+  min_valid_seconds: 25
+  folder_layout: author
+  post_script: ''
+  notify:
+    enabled: false
+    type: feishu
+    webhook: ''
+    at_all: true
+    events:
+    - all
+    start_tpl: ''
+    end_tpl: ''
+  alert_push_enabled: false
+  alert_push_type: ''
+  alert_push_webhook: ''
+  alert_push_levels: red
+  alert_push_cooldown: 60
+
+anchors: []

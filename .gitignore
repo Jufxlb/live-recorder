@@ -1,0 +1,45 @@
+# 运行数据
+logs/
+output/
+data/browser_profile*/
+data/models/
+data/state.json
+dev/probe_profiles/
+dev/logs/
+dev/soak/
+
+# 大件（截图、参考资料、旧安装包、ffmpeg 二进制）
+dev/shots/
+dev/ref/
+dev/backup/
+bin/ffmpeg.exe
+
+# 个人开发过程脚本（含本机绝对路径、真实直播间号，不开源）
+dev/
+
+# 打包产物
+dist/
+build/work/
+build/_ver.txt
+安装包/*.exe
+
+# 本地环境
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+
+# 误放的临时可执行文件
+/temp
+
+# 简易版构建中间产物与日志
+dev/build_lite/
+dev/*.log
+build/work_lite/
+build/_lite_page.js
+
+# 验收探针（含真实直播间号与录制产物，不进仓库）
+dev/acceptance_lite/
+
+# 用户真实配置（含直播间号，不提交；用 anchors.sample.yaml 作模板）
+config/anchors.yaml
