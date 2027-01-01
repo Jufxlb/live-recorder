@@ -31,8 +31,8 @@ class TestVersion(unittest.TestCase):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn(f"当前版本 **v{APP_VERSION}**", readme)
         manual = (ROOT / "使用说明.txt").read_text(encoding="utf-8")
-        self.assertIn(f"抖音直播录制器_标准版_{APP_VERSION}.exe", manual)
-        self.assertIn(f"抖音直播录制器_简易版_{APP_VERSION}.exe", manual)
+        self.assertIn(f"播记直播录制器_标准版_{APP_VERSION}.exe", manual)
+        self.assertIn(f"播记直播录制器_简易版_{APP_VERSION}.exe", manual)
         changelog = (ROOT / "更新记录.md").read_text(encoding="utf-8")
         self.assertIn(f"## v{APP_VERSION}", changelog)
 

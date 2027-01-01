@@ -1,9 +1,9 @@
 """扫描简易版产物目录，按三条体积口径生成 size_report.json。
 
 口径（与《瘦身开发提示词》一致，不许改）：
-1. 主程序：抖音直播录制器简易版.exe + _internal 目录合计 <= 90 MB
+1. 主程序：播记直播录制器简易版.exe + _internal 目录合计 <= 90 MB
 2. 外置 bin/ffmpeg.exe <= 25 MB
-3. Inno 安装包 抖音直播录制器_简易版_*.exe <= 70 MB
+3. Inno 安装包 播记直播录制器_简易版_*.exe <= 70 MB
 """
 from __future__ import annotations
 
@@ -14,10 +14,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 LIMITS = {"main_mb": 90.0, "ffmpeg_mb": 25.0, "installer_mb": 70.0}
-DEFAULT_APP_DIR = ROOT / "dist" / "瘦身验证" / "抖音直播录制器简易版"
-DEFAULT_INSTALLER = ROOT / "dist" / "瘦身验证" / "安装包" / "抖音直播录制器_简易版_1.1.0.exe"
+DEFAULT_APP_DIR = ROOT / "dist" / "瘦身验证" / "播记直播录制器简易版"
+DEFAULT_INSTALLER = ROOT / "dist" / "瘦身验证" / "安装包" / "播记直播录制器_简易版_1.1.0.exe"
 DEFAULT_REPORT = ROOT / "dist" / "瘦身验证" / "size_report.json"
-APP_NAME = "抖音直播录制器简易版"
+APP_NAME = "播记直播录制器简易版"
 
 
 def _dir_size(path: Path) -> int:
@@ -36,7 +36,7 @@ def _find_installer(app_dir: Path, installer: Path | None) -> Path | None:
     cands = []
     for d in (app_dir.parent / "安装包",):
         if d.exists():
-            cands += sorted(d.glob("抖音直播录制器_简易版_*.exe"), key=lambda p: p.stat().st_mtime, reverse=True)
+            cands += sorted(d.glob("播记直播录制器_简易版_*.exe"), key=lambda p: p.stat().st_mtime, reverse=True)
     return cands[0] if cands else None
 
 

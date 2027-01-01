@@ -1,9 +1,9 @@
-; 抖音直播录制器 · 标准版安装包脚本（Inno Setup 6）
+; 播记直播录制器 · 标准版安装包脚本（Inno Setup 6）
 ; 编译：ISCC.exe build\setup.iss
 
-#define AppName "抖音直播录制器"
+#define AppName "播记直播录制器"
 #define AppVersion "1.1.0"
-#define SrcDir "..\dist\抖音直播录制器"
+#define SrcDir "..\dist\播记直播录制器"
 
 [Code]
 const
@@ -15,7 +15,7 @@ var
 begin
   { 安装前先关掉正在运行的旧实例，避免"请关闭程序"卡住安装 }
   Exec(ExpandConstant('{cmd}'),
-       '/c taskkill /IM "抖音直播录制器.exe" /F >nul 2>&1',
+       '/c taskkill /IM "播记直播录制器.exe" /F >nul 2>&1',
        '', SW_HIDE, ewWaitUntilTerminated, Rc);
   Sleep(1200);
 end;
@@ -78,9 +78,9 @@ DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 OutputDir=..\安装包
-OutputBaseFilename=抖音直播录制器_标准版_{#AppVersion}
+OutputBaseFilename=播记直播录制器_标准版_{#AppVersion}
 SetupIconFile=..\bin\recorder.ico
-UninstallDisplayIcon={app}\抖音直播录制器.exe
+UninstallDisplayIcon={app}\播记直播录制器.exe
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
@@ -101,12 +101,12 @@ Name: "desktopicon"; Description: "创建桌面快捷方式"; GroupDescription: 
 Source: "{#SrcDir}\*"; DestDir: "{app}"; Excludes: "data\browser_profile\*,output\*,logs\*,bin\icon_src_*.png,bin\icon_master.png,bin\放ffmpeg到这里.txt"; Flags: recursesubdirs createallsubdirs ignoreversion
 
 [Icons]
-Name: "{group}\{#AppName}（标准版）"; Filename: "{app}\抖音直播录制器.exe"
+Name: "{group}\{#AppName}（标准版）"; Filename: "{app}\播记直播录制器.exe"
 Name: "{group}\使用说明"; Filename: "{app}\使用说明.txt"
-Name: "{autodesktop}\{#AppName}（标准版）"; Filename: "{app}\抖音直播录制器.exe"; Tasks: desktopicon
+Name: "{autodesktop}\{#AppName}（标准版）"; Filename: "{app}\播记直播录制器.exe"; Tasks: desktopicon
 
 [Run]
-Filename: "{app}\抖音直播录制器.exe"; Description: "立即启动 {#AppName}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\播记直播录制器.exe"; Description: "立即启动 {#AppName}"; Flags: nowait postinstall skipifsilent
 
 
 

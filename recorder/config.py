@@ -38,7 +38,7 @@ _DEFAULT_ROOT: Path | None = None
 
 
 def default_output_root() -> Path:
-    """安装版：录制/转写默认落非 C 盘（<盘>:\抖音直播录制器），没有可用非 C 盘才回文档。"""
+    """安装版：录制/转写默认落非 C 盘（<盘>:\播记直播录制器），没有可用非 C 盘才回文档。"""
     global _DEFAULT_ROOT
     if _DEFAULT_ROOT is not None and (not getattr(sys, "frozen", False) or _DEFAULT_ROOT.parent.exists()):
         return _DEFAULT_ROOT
@@ -46,10 +46,10 @@ def default_output_root() -> Path:
     if getattr(sys, "frozen", False):
         drive = _non_c_drive()
         if drive:
-            _DEFAULT_ROOT = Path(drive) / ("抖音直播录制器_简易版" if lite else "抖音直播录制器")
+            _DEFAULT_ROOT = Path(drive) / ("播记直播录制器_简易版" if lite else "播记直播录制器")
         else:
             home = Path(os.environ.get("USERPROFILE") or str(Path.home()))
-            _DEFAULT_ROOT = home / "Documents" / ("抖音直播录制器_简易版" if lite else "抖音直播录制器")
+            _DEFAULT_ROOT = home / "Documents" / ("播记直播录制器_简易版" if lite else "播记直播录制器")
     else:
         _DEFAULT_ROOT = ROOT / "output"
     return _DEFAULT_ROOT

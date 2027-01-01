@@ -3,7 +3,7 @@
 """抖音直播违禁词离线检测器（第一步：只跑已有 srt / 音视频，不接线实时）。
 
 用法：
-    python check_words.py "D:\\抖音直播录制器\\某场\\逐字稿.srt"
+    python check_words.py "D:\\播记直播录制器\\某场\\逐字稿.srt"
     python check_words.py "D:\\...\\20261202_201120.m4a" --dict config/words.json
     python check_words.py "D:\\...\\逐字稿.srt" --json out.json
     python check_words.py --selftest

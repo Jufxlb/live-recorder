@@ -22,7 +22,7 @@ sys.path.insert(0, str(ROOT))
 
 from recorder import APP_VERSION  # noqa: E402
 
-WIN_TITLE = f"抖音直播录制器（简易版） v{APP_VERSION}"
+WIN_TITLE = f"播记直播录制器（简易版） v{APP_VERSION}"
 DEFAULT_PORT = 8898
 MUTEX_NAME = "Local\\DouyinLiveRecorderLite_single_instance"
 
@@ -99,7 +99,7 @@ def _focus_existing() -> bool:
     def cb(hwnd, _):
         buf = ctypes.create_unicode_buffer(256)
         u32.GetWindowTextW(hwnd, buf, 256)
-        if buf.value.startswith("抖音直播录制器（简易版）"):
+        if buf.value.startswith("播记直播录制器（简易版）"):
             found.append(hwnd)
         return True
 

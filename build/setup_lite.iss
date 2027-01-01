@@ -1,10 +1,10 @@
-; 抖音直播录制器 · 简易版安装包脚本（Inno Setup 6）
+; 播记直播录制器 · 简易版安装包脚本（Inno Setup 6）
 ; 只支持抖音直播间、录视频（标清/高清）或音频、纯转写；不带语音模型，体积尽量小
 ; 编译：ISCC.exe build\setup_lite.iss
 
-#define AppName "抖音直播录制器（简易版）"
+#define AppName "播记直播录制器（简易版）"
 #define AppVersion "1.1.0"
-#define SrcDir "..\dist\瘦身验证\抖音直播录制器简易版"
+#define SrcDir "..\dist\瘦身验证\播记直播录制器简易版"
 
 [Code]
 const
@@ -15,7 +15,7 @@ var
   Rc: Integer;
 begin
   Exec(ExpandConstant('{cmd}'),
-       '/c taskkill /IM "抖音直播录制器简易版.exe" /F >nul 2>&1',
+       '/c taskkill /IM "播记直播录制器简易版.exe" /F >nul 2>&1',
        '', SW_HIDE, ewWaitUntilTerminated, Rc);
   Sleep(1200);
 end;
@@ -76,9 +76,9 @@ DefaultGroupName={#AppName}
 DisableProgramGroupPage=yes
 PrivilegesRequired=lowest
 OutputDir=..\dist\瘦身验证\安装包
-OutputBaseFilename=抖音直播录制器_简易版_{#AppVersion}
+OutputBaseFilename=播记直播录制器_简易版_{#AppVersion}
 SetupIconFile=..\bin\recorder.ico
-UninstallDisplayIcon={app}\抖音直播录制器简易版.exe
+UninstallDisplayIcon={app}\播记直播录制器简易版.exe
 Compression=lzma2/max
 SolidCompression=yes
 WizardStyle=modern
@@ -106,9 +106,9 @@ Type: filesandordirs; Name: "{app}\bin"
 Type: filesandordirs; Name: "{app}\ms-playwright"
 
 [Icons]
-Name: "{group}\{#AppName}"; Filename: "{app}\抖音直播录制器简易版.exe"
+Name: "{group}\{#AppName}"; Filename: "{app}\播记直播录制器简易版.exe"
 Name: "{group}\使用说明"; Filename: "{app}\使用说明.txt"
-Name: "{autodesktop}\{#AppName}"; Filename: "{app}\抖音直播录制器简易版.exe"; Tasks: desktopicon
+Name: "{autodesktop}\{#AppName}"; Filename: "{app}\播记直播录制器简易版.exe"; Tasks: desktopicon
 
 [UninstallDelete]
 Type: filesandordirs; Name: "{app}\data"
@@ -118,4 +118,4 @@ Type: filesandordirs; Name: "{app}\config"
 Type: dirifempty; Name: "{app}"
 
 [Run]
-Filename: "{app}\抖音直播录制器简易版.exe"; Description: "立即启动 {#AppName}"; Flags: nowait postinstall skipifsilent
+Filename: "{app}\播记直播录制器简易版.exe"; Description: "立即启动 {#AppName}"; Flags: nowait postinstall skipifsilent

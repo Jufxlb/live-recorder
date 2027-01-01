@@ -61,7 +61,7 @@ a.binaries = [b for b in a.binaries
 pyz = PYZ(a.pure)
 exe = EXE(
     pyz, a.scripts, [], exclude_binaries=True,
-    name="抖音直播录制器简易版", debug=False, strip=False, upx=False,
+    name="播记直播录制器简易版", debug=False, strip=False, upx=False,
     console=False, icon=r"D:\Doubao\live-recorder\bin\recorder.ico",
 )
-coll = COLLECT(exe, a.binaries, a.datas, strip=False, upx=False, name="抖音直播录制器简易版")
+coll = COLLECT(exe, a.binaries, a.datas, strip=False, upx=False, name="播记直播录制器简易版")

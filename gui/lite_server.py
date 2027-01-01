@@ -126,7 +126,7 @@ class Handler(BaseHTTPRequestHandler):
 PAGE = r"""<!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>抖音直播录制器（简易版）</title>
+<title>播记直播录制器（简易版）</title>
 <style>
 :root{--bg:#f1f4f9;--panel:#fff;--line:#dfe6ef;--line2:#e8edf4;--txt:#101828;--txt2:#344054;--dim:#667085;--muted:#98a2b3;--ok:#0f9d76;--ok-bg:#e7f7f0;--ok-txt:#0b7a5c;--warn:#b54708;--warn-bg:#fff4e5;--warn-txt:#b54708;--bad:#d92d20;--bad-bg:#fef0ef;--well:#f7f9fc;--link:#1570ef;--mask:rgba(16,24,40,.32)}
 *{box-sizing:border-box}
@@ -201,7 +201,7 @@ select.mini:disabled{opacity:.55;cursor:not-allowed}
 <div class="wrap">
 <header>
   <div class="brand"><div class="logo">简</div>
-    <div><h1>抖音直播录制器（简易版）<span style="font-size:11px;color:var(--dim);font-weight:400;margin-left:6px">v<span id="ver"></span></span></h1>
+    <div><h1>播记直播录制器（简易版）<span style="font-size:11px;color:var(--dim);font-weight:400;margin-left:6px">v<span id="ver"></span></span></h1>
       <div class="sub">仅支持抖音直播间 · 只录视频（标清/高清）或音频 · 自动转文字</div></div>
   </div>
   <nav><button data-tab="ov" class="on">直播间</button><button data-tab="se">录制记录</button><button data-tab="st">设置</button></nav>

@@ -913,7 +913,7 @@ class LiteManager(Manager):
             "asr_phase": prog.get("phase") or "",
         }
         return {
-            "meta": {"version": APP_VERSION, "edition": "简易版", "title": "抖音直播录制器（简易版）"},
+            "meta": {"version": APP_VERSION, "edition": "简易版", "title": "播记直播录制器（简易版）"},
             "anchors": a_list, "sessions": s_list, "stats": stats,
             "settings": {
                 "record_mode": cfg_mode,
